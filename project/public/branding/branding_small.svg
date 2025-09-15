@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g fill="white">
+    <!-- Top diamond -->
+    <path d="M16 2L20 8H12L16 2Z"/>
+    <!-- Middle diamond -->
+    <path d="M16 10L22 16L16 22L10 16L16 10Z"/>
+    <!-- Bottom diamond -->
+    <path d="M16 30L12 24H20L16 30Z"/>
+  </g>
+</svg>
